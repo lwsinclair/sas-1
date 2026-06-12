@@ -1,0 +1,9 @@
+{
+  "bundle": "t005_anyalpha_split",
+  "source_file": "xioabai.sas",
+  "source_excerpt": "xioabai.sas (lines ~361-371)",
+  "source_blob_sha": "2ec235f23b98349483883625a459e1ec7621644d",
+  "source_commit": "258fd945980aff7bca9d1b01e80d3b19e8ddb857",
+  "tier": "real_data",
+  "notes": "anyalpha/anydigit/substrn split alphanumeric model codes; inline cards, no edits."
+}

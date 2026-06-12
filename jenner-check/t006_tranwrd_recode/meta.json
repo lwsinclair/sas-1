@@ -1,0 +1,9 @@
+{
+  "bundle": "t006_tranwrd_recode",
+  "source_file": "xioabai.sas",
+  "source_excerpt": "xioabai.sas (lines ~374-385)",
+  "source_blob_sha": "2ec235f23b98349483883625a459e1ec7621644d",
+  "source_commit": "258fd945980aff7bca9d1b01e80d3b19e8ddb857",
+  "tier": "real_data",
+  "notes": "tranwrd() chained recode of Chinese efficacy categories; inline cards, no edits."
+}

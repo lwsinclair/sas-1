@@ -1,0 +1,9 @@
+{
+  "bundle": "t002_format_grade",
+  "source_file": "xioabai.sas",
+  "source_excerpt": "xioabai.sas (lines ~153-167)",
+  "source_blob_sha": "2ec235f23b98349483883625a459e1ec7621644d",
+  "source_commit": "258fd945980aff7bca9d1b01e80d3b19e8ddb857",
+  "tier": "real_data",
+  "notes": "proc format custom $-informat + numeric value format with Chinese labels; inline cards, no edits."
+}
